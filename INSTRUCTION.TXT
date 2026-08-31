@@ -1,0 +1,14 @@
+1. search_documents
+What are the main risks mentioned in this document?
+
+2. calculate_metrics
+Calculate the ROI if I invested 10000 and it grew to 14500
+
+3. summarize_document
+Summarize the key points of this document
+
+4. analyze_sentiment
+Is the overall tone of this document bullish or bearish?
+
+5. manage_watchlist
+Add Vanguard S&P 500 to my watchlist
